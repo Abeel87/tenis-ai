@@ -1,6 +1,6 @@
 {
   "version": "v8.9.3",
-  "generated_at": "2026-11-28T19:07:48.154534+00:00",
+  "generated_at": "2026-11-28T21:41:19.878832+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
@@ -12,16 +12,16 @@
     "scale": 400.0,
     "surface_shrink_n": 12.0,
     "decay_half_life_days": 720.0,
-    "events": 26397,
+    "events": 26400,
     "players": 1851,
     "player_surface_timelines": 3378,
-    "rows_with_both_surface_history": 11038
+    "rows_with_both_surface_history": 11043
   },
   "training": {
-    "rows_total": 11325,
-    "matches_total": 2352,
-    "train_rows": 9048,
-    "train_matches": 1881,
+    "rows_total": 11330,
+    "matches_total": 2353,
+    "train_rows": 9053,
+    "train_matches": 1882,
     "holdout_rows": 2277,
     "holdout_matches": 471,
     "chronological_match_split": "80/20",
@@ -34,34 +34,34 @@
   "holdout": {
     "catboost_player": {
       "n": 2277,
-      "selected_n": 1196,
-      "accuracy": 72.7,
-      "brier": 0.21894,
-      "log_loss": 0.63002,
-      "avg_probability": 60.2
+      "selected_n": 1180,
+      "accuracy": 72.8,
+      "brier": 0.21858,
+      "log_loss": 0.62904,
+      "avg_probability": 60.1
     },
     "catboost_player_elo": {
       "n": 2277,
-      "selected_n": 1195,
-      "accuracy": 73.1,
-      "brier": 0.21714,
-      "log_loss": 0.62534,
-      "avg_probability": 60.5
+      "selected_n": 1189,
+      "accuracy": 73.5,
+      "brier": 0.21762,
+      "log_loss": 0.6264,
+      "avg_probability": 60.4
     },
     "ensemble_player": {
       "n": 2277,
       "selected_n": 1124,
       "accuracy": 74.1,
-      "brier": 0.21834,
-      "log_loss": 0.62806,
+      "brier": 0.21822,
+      "log_loss": 0.6278,
       "avg_probability": 58.8
     },
     "ensemble_player_elo": {
       "n": 2277,
       "selected_n": 1108,
       "accuracy": 74.2,
-      "brier": 0.218,
-      "log_loss": 0.62728,
+      "brier": 0.21788,
+      "log_loss": 0.62701,
       "avg_probability": 58.8
     },
     "tabpfn": {
@@ -74,37 +74,37 @@
     },
     "tabpfn_elo": {
       "n": 97,
-      "selected_n": 82,
-      "accuracy": 73.2,
-      "brier": 0.20226,
-      "log_loss": 0.60076,
+      "selected_n": 83,
+      "accuracy": 73.5,
+      "brier": 0.20222,
+      "log_loss": 0.60068,
       "avg_probability": 73.2
     }
   },
   "gates": {
     "catboost_player_elo": {
-      "status": "promising",
+      "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.0018,
-      "log_loss_gain": 0.00468,
-      "accuracy_delta_pp": 0.4
+      "brier_gain": 0.00096,
+      "log_loss_gain": 0.00264,
+      "accuracy_delta_pp": 0.7
     },
     "ensemble_player_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
       "brier_gain": 0.00034,
-      "log_loss_gain": 0.00078,
+      "log_loss_gain": 0.00079,
       "accuracy_delta_pp": 0.1
     },
     "tabpfn_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00029,
-      "log_loss_gain": 0.00067,
-      "accuracy_delta_pp": -0.3
+      "brier_gain": 0.00033,
+      "log_loss_gain": 0.00075,
+      "accuracy_delta_pp": 0.0
     }
   },
   "note": "Elo zasila wyłącznie eksperymenty SHADOW: CatBoost+Player+Elo, Ensemble+Player Learning+Elo i TabPFN+Elo. 0% wpływu na PROD/Generator/final_score."
