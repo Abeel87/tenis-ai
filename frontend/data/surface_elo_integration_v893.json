@@ -1,6 +1,6 @@
 {
   "version": "v8.9.3",
-  "generated_at": "2026-11-28T21:41:19.878832+00:00",
+  "generated_at": "2026-11-29T00:51:37.810500+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
@@ -12,18 +12,18 @@
     "scale": 400.0,
     "surface_shrink_n": 12.0,
     "decay_half_life_days": 720.0,
-    "events": 26400,
+    "events": 26401,
     "players": 1851,
     "player_surface_timelines": 3378,
-    "rows_with_both_surface_history": 11043
+    "rows_with_both_surface_history": 10886
   },
   "training": {
-    "rows_total": 11330,
-    "matches_total": 2353,
-    "train_rows": 9053,
-    "train_matches": 1882,
-    "holdout_rows": 2277,
-    "holdout_matches": 471,
+    "rows_total": 11173,
+    "matches_total": 2322,
+    "train_rows": 8925,
+    "train_matches": 1857,
+    "holdout_rows": 2248,
+    "holdout_matches": 465,
     "chronological_match_split": "80/20",
     "leakage_policy": "elo_strictly_before_match_day_and_fit_train_only_for_holdout"
   },
@@ -33,77 +33,77 @@
   },
   "holdout": {
     "catboost_player": {
-      "n": 2277,
-      "selected_n": 1180,
-      "accuracy": 72.8,
-      "brier": 0.21858,
-      "log_loss": 0.62904,
-      "avg_probability": 60.1
-    },
-    "catboost_player_elo": {
-      "n": 2277,
-      "selected_n": 1189,
-      "accuracy": 73.5,
-      "brier": 0.21762,
-      "log_loss": 0.6264,
+      "n": 2248,
+      "selected_n": 1195,
+      "accuracy": 73.1,
+      "brier": 0.21831,
+      "log_loss": 0.62846,
       "avg_probability": 60.4
     },
+    "catboost_player_elo": {
+      "n": 2248,
+      "selected_n": 1176,
+      "accuracy": 73.7,
+      "brier": 0.2163,
+      "log_loss": 0.62341,
+      "avg_probability": 60.7
+    },
     "ensemble_player": {
-      "n": 2277,
-      "selected_n": 1124,
-      "accuracy": 74.1,
-      "brier": 0.21822,
-      "log_loss": 0.6278,
+      "n": 2248,
+      "selected_n": 1114,
+      "accuracy": 74.2,
+      "brier": 0.21806,
+      "log_loss": 0.62746,
       "avg_probability": 58.8
     },
     "ensemble_player_elo": {
-      "n": 2277,
-      "selected_n": 1108,
-      "accuracy": 74.2,
-      "brier": 0.21788,
-      "log_loss": 0.62701,
+      "n": 2248,
+      "selected_n": 1097,
+      "accuracy": 74.4,
+      "brier": 0.21772,
+      "log_loss": 0.62665,
       "avg_probability": 58.8
     },
     "tabpfn": {
-      "n": 97,
-      "selected_n": 83,
-      "accuracy": 73.5,
-      "brier": 0.20255,
-      "log_loss": 0.60143,
-      "avg_probability": 73.2
+      "n": 82,
+      "selected_n": 71,
+      "accuracy": 74.6,
+      "brier": 0.19686,
+      "log_loss": 0.59135,
+      "avg_probability": 74.0
     },
     "tabpfn_elo": {
-      "n": 97,
-      "selected_n": 83,
-      "accuracy": 73.5,
-      "brier": 0.20222,
-      "log_loss": 0.60068,
-      "avg_probability": 73.2
+      "n": 82,
+      "selected_n": 71,
+      "accuracy": 74.6,
+      "brier": 0.19648,
+      "log_loss": 0.59046,
+      "avg_probability": 73.9
     }
   },
   "gates": {
     "catboost_player_elo": {
-      "status": "watch",
+      "status": "promising",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00096,
-      "log_loss_gain": 0.00264,
-      "accuracy_delta_pp": 0.7
+      "brier_gain": 0.00201,
+      "log_loss_gain": 0.00505,
+      "accuracy_delta_pp": 0.6
     },
     "ensemble_player_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
       "brier_gain": 0.00034,
-      "log_loss_gain": 0.00079,
-      "accuracy_delta_pp": 0.1
+      "log_loss_gain": 0.00081,
+      "accuracy_delta_pp": 0.2
     },
     "tabpfn_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00033,
-      "log_loss_gain": 0.00075,
+      "brier_gain": 0.00038,
+      "log_loss_gain": 0.00089,
       "accuracy_delta_pp": 0.0
     }
   },
