@@ -1,6 +1,6 @@
 {
   "version": "v8.9.3",
-  "generated_at": "2026-11-29T17:58:21.831430+00:00",
+  "generated_at": "2026-11-29T20:26:49.785872+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
@@ -15,14 +15,14 @@
     "events": 26404,
     "players": 1851,
     "player_surface_timelines": 3378,
-    "rows_with_both_surface_history": 10886
+    "rows_with_both_surface_history": 10894
   },
   "training": {
-    "rows_total": 11173,
-    "matches_total": 2323,
-    "train_rows": 8923,
-    "train_matches": 1858,
-    "holdout_rows": 2250,
+    "rows_total": 11181,
+    "matches_total": 2324,
+    "train_rows": 8930,
+    "train_matches": 1859,
+    "holdout_rows": 2251,
     "holdout_matches": 465,
     "chronological_match_split": "80/20",
     "leakage_policy": "elo_strictly_before_match_day_and_fit_train_only_for_holdout"
@@ -33,78 +33,78 @@
   },
   "holdout": {
     "catboost_player": {
-      "n": 2250,
-      "selected_n": 1170,
-      "accuracy": 72.6,
-      "brier": 0.21843,
-      "log_loss": 0.62881,
-      "avg_probability": 60.1
+      "n": 2251,
+      "selected_n": 1194,
+      "accuracy": 72.4,
+      "brier": 0.2197,
+      "log_loss": 0.63161,
+      "avg_probability": 60.6
     },
     "catboost_player_elo": {
-      "n": 2250,
-      "selected_n": 1183,
-      "accuracy": 72.6,
-      "brier": 0.21764,
-      "log_loss": 0.6263,
-      "avg_probability": 60.5
+      "n": 2251,
+      "selected_n": 1186,
+      "accuracy": 73.0,
+      "brier": 0.21753,
+      "log_loss": 0.62595,
+      "avg_probability": 60.7
     },
     "ensemble_player": {
-      "n": 2250,
-      "selected_n": 1114,
-      "accuracy": 74.1,
-      "brier": 0.21865,
-      "log_loss": 0.62863,
+      "n": 2251,
+      "selected_n": 1117,
+      "accuracy": 74.0,
+      "brier": 0.21883,
+      "log_loss": 0.62902,
       "avg_probability": 58.9
     },
     "ensemble_player_elo": {
-      "n": 2250,
-      "selected_n": 1099,
+      "n": 2251,
+      "selected_n": 1103,
       "accuracy": 74.2,
-      "brier": 0.2183,
-      "log_loss": 0.62782,
-      "avg_probability": 58.8
+      "brier": 0.21846,
+      "log_loss": 0.62817,
+      "avg_probability": 58.9
     },
     "tabpfn": {
-      "n": 97,
-      "selected_n": 79,
-      "accuracy": 72.2,
-      "brier": 0.21763,
-      "log_loss": 0.63428,
-      "avg_probability": 71.6
+      "n": 102,
+      "selected_n": 83,
+      "accuracy": 72.3,
+      "brier": 0.21779,
+      "log_loss": 0.63494,
+      "avg_probability": 71.5
     },
     "tabpfn_elo": {
-      "n": 97,
-      "selected_n": 79,
-      "accuracy": 72.2,
-      "brier": 0.21731,
-      "log_loss": 0.63353,
-      "avg_probability": 71.5
+      "n": 102,
+      "selected_n": 84,
+      "accuracy": 72.6,
+      "brier": 0.21601,
+      "log_loss": 0.63098,
+      "avg_probability": 71.6
     }
   },
   "gates": {
     "catboost_player_elo": {
-      "status": "watch",
+      "status": "promising",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00079,
-      "log_loss_gain": 0.00251,
-      "accuracy_delta_pp": 0.0
+      "brier_gain": 0.00217,
+      "log_loss_gain": 0.00566,
+      "accuracy_delta_pp": 0.6
     },
     "ensemble_player_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00035,
-      "log_loss_gain": 0.00081,
-      "accuracy_delta_pp": 0.1
+      "brier_gain": 0.00037,
+      "log_loss_gain": 0.00085,
+      "accuracy_delta_pp": 0.2
     },
     "tabpfn_elo": {
-      "status": "watch",
+      "status": "promising",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00032,
-      "log_loss_gain": 0.00075,
-      "accuracy_delta_pp": 0.0
+      "brier_gain": 0.00178,
+      "log_loss_gain": 0.00396,
+      "accuracy_delta_pp": 0.3
     }
   },
   "note": "Elo zasila wyłącznie eksperymenty SHADOW: CatBoost+Player+Elo, Ensemble+Player Learning+Elo i TabPFN+Elo. 0% wpływu na PROD/Generator/final_score."
