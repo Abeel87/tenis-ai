@@ -1,6 +1,6 @@
 {
   "version": "v8.9.3",
-  "generated_at": "2026-12-01T13:30:21.767007+00:00",
+  "generated_at": "2026-12-01T20:17:59.610598+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
@@ -12,18 +12,18 @@
     "scale": 400.0,
     "surface_shrink_n": 12.0,
     "decay_half_life_days": 720.0,
-    "events": 26500,
-    "players": 1862,
-    "player_surface_timelines": 3396,
-    "rows_with_both_surface_history": 10864
+    "events": 26533,
+    "players": 1868,
+    "player_surface_timelines": 3411,
+    "rows_with_both_surface_history": 10896
   },
   "training": {
-    "rows_total": 11145,
-    "matches_total": 2317,
-    "train_rows": 8899,
-    "train_matches": 1853,
-    "holdout_rows": 2246,
-    "holdout_matches": 464,
+    "rows_total": 11175,
+    "matches_total": 2326,
+    "train_rows": 8935,
+    "train_matches": 1860,
+    "holdout_rows": 2240,
+    "holdout_matches": 466,
     "chronological_match_split": "80/20",
     "leakage_policy": "elo_strictly_before_match_day_and_fit_train_only_for_holdout"
   },
@@ -33,77 +33,77 @@
   },
   "holdout": {
     "catboost_player": {
-      "n": 2246,
-      "selected_n": 1198,
-      "accuracy": 73.3,
-      "brier": 0.2181,
-      "log_loss": 0.62813,
-      "avg_probability": 60.7
+      "n": 2240,
+      "selected_n": 1160,
+      "accuracy": 73.4,
+      "brier": 0.2164,
+      "log_loss": 0.62451,
+      "avg_probability": 60.0
     },
     "catboost_player_elo": {
-      "n": 2246,
-      "selected_n": 1189,
-      "accuracy": 73.4,
-      "brier": 0.21739,
-      "log_loss": 0.62592,
-      "avg_probability": 60.9
+      "n": 2240,
+      "selected_n": 1212,
+      "accuracy": 73.8,
+      "brier": 0.21517,
+      "log_loss": 0.62115,
+      "avg_probability": 61.2
     },
     "ensemble_player": {
-      "n": 2246,
-      "selected_n": 1118,
-      "accuracy": 74.1,
-      "brier": 0.21764,
-      "log_loss": 0.62659,
+      "n": 2240,
+      "selected_n": 1123,
+      "accuracy": 74.4,
+      "brier": 0.21662,
+      "log_loss": 0.62429,
       "avg_probability": 59.0
     },
     "ensemble_player_elo": {
-      "n": 2246,
-      "selected_n": 1104,
-      "accuracy": 74.3,
-      "brier": 0.21728,
-      "log_loss": 0.62575,
+      "n": 2240,
+      "selected_n": 1110,
+      "accuracy": 74.5,
+      "brier": 0.21629,
+      "log_loss": 0.62353,
       "avg_probability": 58.9
     },
     "tabpfn": {
-      "n": 103,
-      "selected_n": 83,
-      "accuracy": 72.3,
-      "brier": 0.21717,
-      "log_loss": 0.63362,
-      "avg_probability": 71.4
+      "n": 96,
+      "selected_n": 76,
+      "accuracy": 75.0,
+      "brier": 0.20702,
+      "log_loss": 0.61095,
+      "avg_probability": 71.0
     },
     "tabpfn_elo": {
-      "n": 103,
-      "selected_n": 84,
-      "accuracy": 72.6,
-      "brier": 0.21538,
-      "log_loss": 0.62961,
-      "avg_probability": 71.5
+      "n": 96,
+      "selected_n": 77,
+      "accuracy": 75.3,
+      "brier": 0.20552,
+      "log_loss": 0.6076,
+      "avg_probability": 71.2
     }
   },
   "gates": {
     "catboost_player_elo": {
-      "status": "watch",
+      "status": "promising",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00071,
-      "log_loss_gain": 0.00221,
-      "accuracy_delta_pp": 0.1
+      "brier_gain": 0.00123,
+      "log_loss_gain": 0.00336,
+      "accuracy_delta_pp": 0.4
     },
     "ensemble_player_elo": {
       "status": "watch",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00036,
-      "log_loss_gain": 0.00084,
-      "accuracy_delta_pp": 0.2
+      "brier_gain": 0.00033,
+      "log_loss_gain": 0.00076,
+      "accuracy_delta_pp": 0.1
     },
     "tabpfn_elo": {
       "status": "promising",
       "production_influence": false,
       "auto_promotion": false,
-      "brier_gain": 0.00179,
-      "log_loss_gain": 0.00401,
+      "brier_gain": 0.0015,
+      "log_loss_gain": 0.00335,
       "accuracy_delta_pp": 0.3
     }
   },
