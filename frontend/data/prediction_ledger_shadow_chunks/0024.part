@@ -252604,6 +252604,88 @@ SS_SEMANTICS_AUDIT_ONLY",
     },
     {
       "schema_version": "prediction-ledger-shadow-v1",
+      "prediction_id": "pred_ef4aee25a78b50dec1f056f7ee9d4a888ccf9bbaf3311918a8e8b767b6052aa1",
+      "mode": "SHADOW_ONLY",
+      "capture_stage": "PRE_SELECTION",
+      "population_tags": [
+        "ALL"
+      ],
+      "match_key": "id:227150",
+      "candidate_identity": "match_total|23.5|over",
+      "candidate_key": "match_total|23.5|over",
+      "market": "match_total",
+      "pick": "over",
+      "line": 23.5,
+      "scheduled_time": "2026-12-02T09:00:00+00:00",
+      "captured_at": "2026-12-02T02:49:52.233353+00:00",
+      "producer": {
+        "owner": "autolearn_v84",
+        "version": "v8.4B"
+      },
+      "score_semantics": "probability_0_1",
+      "model_scores": {
+        "current": {
+          "available": true,
+          "value": 0.453718611281,
+          "owner": "current_engine",
+          "version": "autolearn_calibrated_current"
+        },
+        "catboost": {
+          "available": true,
+          "value": 0.493344166382,
+          "owner": "catboost_autolearn",
+          "version": "catboost_v84"
+        },
+        "tabpfn": {
+          "available": false,
+          "value": null,
+          "owner": "tabpfn_challenger",
+          "version": "TabPFN-2_V2"
+        },
+        "ensemble": {
+          "available": true,
+          "value": 0.481139252071,
+          "owner": "autolearn_ensemble",
+          "version": "v8.4B"
+        }
+      },
+      "context_snapshot_sha256": "sha256:72d3c5a6f19260e13eed5f80113df052abb3bc00fef231e71b1910ced0fa92bb",
+      "context_snapshot_provenance": "autolearn_v84.current_rows_pre_selection",
+      "readiness_snapshot": {
+        "mode": "SHADOW_READINESS_SEMANTICS_AUDIT_ONLY",
+        "available": true,
+        "status": "READINESS_SEMANTICS_SHADOW_EVIDENCE_READY",
+        "reason": "EXACT_RESULTS_SNAPSHOT_ALIGNED",
+        "generated_at": "2026-12-01T23:53:42.323358+00:00",
+        "results_snapshot_contract": "canonical-json-sha256-v1",
+        "results_snapshot_sha256": "ee2fc2bd71623fa52fc4a0b713a6fed06651d5b9e4e5a43b78da00c61f5e077d"
+      },
+      "selection_facts": {
+        "model_available": {
+          "current": true,
+          "catboost": true,
+          "tabpfn": false
+        },
+        "generator_selected": null,
+        "playable": null,
+        "symphony_selected": null,
+        "ineed_selected": null
+      },
+      "production_influence": false,
+      "runtime_gating_enabled": false,
+      "learning_consumer_enabled": false,
+      "telemetry_consumer_enabled": false,
+      "settlement_enabled": false,
+      "settlement": {
+        "key": "id:227150::match_total|23.5|over",
+        "result": null,
+        "source": null,
+        "settled_at": null
+      },
+      "immutable_after_match_start": true
+    },
+    {
+      "schema_version": "prediction-ledger-shadow-v1",
       "prediction_id": "pred_f0bb4df731feba7241588298bd67fabf76c338c4b152ed6e4a035eef7fc3a5d9",
       "mode": "SHADOW_ONLY",
       "capture_stage": "PRE_SELECTION",
@@ -288011,16 +288093,16 @@ SS_SEMANTICS_AUDIT_ONLY",
     }
   ],
   "summary": {
-    "rows": 171104,
-    "captured_this_run": 2,
+    "rows": 171105,
+    "captured_this_run": 1,
     "population_counts": {
-      "ALL": 171104,
+      "ALL": 171105,
       "PLAYABLE": null,
       "SELECTED": null
     },
     "model_available_counts": {
-      "current": 171104,
-      "catboost": 171104,
+      "current": 171105,
+      "catboost": 171105,
       "tabpfn": 15133
     },
     "common_current_catboost_tabpfn": 15133
