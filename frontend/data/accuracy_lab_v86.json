@@ -1,6 +1,6 @@
 {
   "version": "v8.6-shadow",
-  "generated_at": "2026-12-03T12:48:58.367672+00:00",
+  "generated_at": "2026-12-03T13:28:29.649572+00:00",
   "status": "ACTIVE",
   "production_mode": "shadow_only",
   "production_changed": false,
@@ -211,80 +211,12 @@
     }
   },
   "tabpfn_native_ab": {
-    "status": "ok",
-    "variants": {
-      "native_300_e1": {
-        "status": "ok",
-        "train_rows": 300,
-        "n_estimators": 1,
-        "external_one_hot": false,
-        "categorical_features_indices": [
-          17,
-          18,
-          19,
-          20,
-          21,
-          22
-        ],
-        "calibration": {
-          "n": 2779,
-          "coverage": 1.0,
-          "brier": 0.21916,
-          "log_loss": 0.63073,
-          "selected_n": 1621,
-          "selected_coverage": 0.5833,
-          "accuracy": 71.9,
-          "threshold": 65.0
-        },
-        "validation": {
-          "n": 2706,
-          "coverage": 1.0,
-          "brier": 0.21148,
-          "log_loss": 0.61484,
-          "selected_n": 1606,
-          "selected_coverage": 0.5935,
-          "accuracy": 74.9,
-          "threshold": 65.0
-        }
-      },
-      "native_600_e4": {
-        "status": "ok",
-        "train_rows": 600,
-        "n_estimators": 4,
-        "external_one_hot": false,
-        "categorical_features_indices": [
-          17,
-          18,
-          19,
-          20,
-          21,
-          22
-        ],
-        "calibration": {
-          "n": 2779,
-          "coverage": 1.0,
-          "brier": 0.21453,
-          "log_loss": 0.61974,
-          "selected_n": 1792,
-          "selected_coverage": 0.6448,
-          "accuracy": 71.1,
-          "threshold": 65.0
-        },
-        "validation": {
-          "n": 2706,
-          "coverage": 1.0,
-          "brier": 0.20545,
-          "log_loss": 0.59985,
-          "selected_n": 1782,
-          "selected_coverage": 0.6585,
-          "accuracy": 74.4,
-          "threshold": 65.0
-        }
-      }
-    }
+    "status": "unavailable",
+    "reason": "tabpfn_not_installed_this_run",
+    "variants": {}
   },
   "router_shadow": {
-    "global_cal_champion": "native_600_e4",
+    "global_cal_champion": "current",
     "segment_levels": [
       {
         "fields": [
@@ -294,22 +226,22 @@
         ],
         "segments": {
           "match_total|ATP|HARD": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 60,
-            "brier": 0.21437,
-            "log_loss": 0.61988
+            "brier": 0.21516,
+            "log_loss": 0.62218
           },
           "set1_total|ATP|HARD": {
-            "model": "native_300_e1",
+            "model": "direct_catboost",
             "cal_n": 59,
-            "brier": 0.26609,
-            "log_loss": 0.73856
+            "brier": 0.27261,
+            "log_loss": 0.74894
           },
           "game_state|ATP|HARD": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 54,
-            "brier": 0.23775,
-            "log_loss": 0.66884
+            "brier": 0.24269,
+            "log_loss": 0.68602
           },
           "match_total|CHALLENGER|HARD": {
             "model": "direct_catboost",
@@ -318,16 +250,16 @@
             "log_loss": 0.62154
           },
           "set1_total|CHALLENGER|HARD": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 612,
-            "brier": 0.19026,
-            "log_loss": 0.5675
+            "brier": 0.19106,
+            "log_loss": 0.56923
           },
           "game_state|CHALLENGER|HARD": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 576,
-            "brier": 0.23469,
-            "log_loss": 0.66197
+            "brier": 0.235,
+            "log_loss": 0.66287
           },
           "match_total|CHALLENGER|CLAY": {
             "model": "current",
@@ -336,10 +268,10 @@
             "log_loss": 0.56778
           },
           "set1_total|CHALLENGER|CLAY": {
-            "model": "native_300_e1",
+            "model": "current",
             "cal_n": 161,
-            "brier": 0.18177,
-            "log_loss": 0.54493
+            "brier": 0.18386,
+            "log_loss": 0.55106
           },
           "game_state|CHALLENGER|CLAY": {
             "model": "current",
@@ -348,10 +280,10 @@
             "log_loss": 0.65489
           },
           "match_total|ITF|HARD": {
-            "model": "native_300_e1",
+            "model": "direct_catboost",
             "cal_n": 44,
-            "brier": 0.27686,
-            "log_loss": 0.75248
+            "brier": 0.2818,
+            "log_loss": 0.76257
           },
           "set1_total|ITF|HARD": {
             "model": "direct_catboost",
@@ -372,22 +304,22 @@
             "log_loss": 0.56449
           },
           "set1_winner|CHALLENGER|HARD": {
-            "model": "native_300_e1",
+            "model": "direct_catboost",
             "cal_n": 50,
-            "brier": 0.25456,
-            "log_loss": 0.70235
+            "brier": 0.26661,
+            "log_loss": 0.72752
           },
           "set1_total|WTA|HARD": {
-            "model": "native_300_e1",
+            "model": "current",
             "cal_n": 31,
-            "brier": 0.15499,
-            "log_loss": 0.48909
+            "brier": 0.15697,
+            "log_loss": 0.49336
           },
           "game_state|WTA|HARD": {
-            "model": "native_300_e1",
+            "model": "current",
             "cal_n": 27,
-            "brier": 0.24959,
-            "log_loss": 0.69234
+            "brier": 0.25774,
+            "log_loss": 0.70955
           },
           "match_total|ITF|CLAY": {
             "model": "direct_catboost",
@@ -402,10 +334,10 @@
             "log_loss": 0.45228
           },
           "game_state|ITF|CLAY": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 54,
-            "brier": 0.22147,
-            "log_loss": 0.63409
+            "brier": 0.23101,
+            "log_loss": 0.6533
           }
         }
       },
@@ -416,22 +348,22 @@
         ],
         "segments": {
           "match_total|ATP": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 60,
-            "brier": 0.21437,
-            "log_loss": 0.61988
+            "brier": 0.21516,
+            "log_loss": 0.62218
           },
           "set1_total|ATP": {
-            "model": "native_300_e1",
+            "model": "direct_catboost",
             "cal_n": 59,
-            "brier": 0.26609,
-            "log_loss": 0.73856
+            "brier": 0.27261,
+            "log_loss": 0.74894
           },
           "game_state|ATP": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 54,
-            "brier": 0.23775,
-            "log_loss": 0.66884
+            "brier": 0.24269,
+            "log_loss": 0.68602
           },
           "match_total|CHALLENGER": {
             "model": "current",
@@ -440,16 +372,16 @@
             "log_loss": 0.61408
           },
           "set1_total|CHALLENGER": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 773,
-            "brier": 0.18886,
-            "log_loss": 0.56412
+            "brier": 0.18956,
+            "log_loss": 0.56545
           },
           "game_state|CHALLENGER": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 726,
-            "brier": 0.23411,
-            "log_loss": 0.6608
+            "brier": 0.23418,
+            "log_loss": 0.66122
           },
           "match_total|ITF": {
             "model": "direct_catboost",
@@ -464,10 +396,10 @@
             "log_loss": 0.49771
           },
           "game_state|ITF": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 132,
-            "brier": 0.22839,
-            "log_loss": 0.6486
+            "brier": 0.23145,
+            "log_loss": 0.6542
           },
           "match_winner|CHALLENGER": {
             "model": "direct_catboost",
@@ -482,10 +414,10 @@
             "log_loss": 0.68372
           },
           "set1_total|WTA": {
-            "model": "native_300_e1",
+            "model": "current",
             "cal_n": 31,
-            "brier": 0.15499,
-            "log_loss": 0.48909
+            "brier": 0.15697,
+            "log_loss": 0.49336
           }
         }
       },
@@ -501,16 +433,16 @@
             "log_loss": 0.63249
           },
           "set1_total": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 1004,
-            "brier": 0.1893,
-            "log_loss": 0.5654
+            "brier": 0.19037,
+            "log_loss": 0.56759
           },
           "game_state": {
-            "model": "native_600_e4",
+            "model": "current",
             "cal_n": 939,
-            "brier": 0.23401,
-            "log_loss": 0.66056
+            "brier": 0.23496,
+            "log_loss": 0.66305
           },
           "match_winner": {
             "model": "current",
@@ -530,18 +462,16 @@
     "validation": {
       "n": 2706,
       "coverage": 1.0,
-      "brier": 0.20428,
-      "log_loss": 0.59691,
-      "selected_n": 1737,
-      "selected_coverage": 0.6419,
-      "accuracy": 75.4,
+      "brier": 0.20548,
+      "log_loss": 0.59977,
+      "selected_n": 1792,
+      "selected_coverage": 0.6622,
+      "accuracy": 75.1,
       "threshold": 65.0
     },
     "validation_model_usage": {
-      "current": 328,
-      "direct_catboost": 706,
-      "native_300_e1": 337,
-      "native_600_e4": 1335
+      "current": 1868,
+      "direct_catboost": 838
     },
     "policy": "calibration_only_champion_selection_hierarchical_fallback_validation_untouched"
   },
@@ -561,9 +491,7 @@
   ],
   "models_available_for_router": [
     "current",
-    "direct_catboost",
-    "native_300_e1",
-    "native_600_e4"
+    "direct_catboost"
   ],
   "promotion_gate": {
     "status": "shadow_only",
