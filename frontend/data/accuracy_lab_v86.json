@@ -1,6 +1,6 @@
 {
   "version": "v8.6-shadow",
-  "generated_at": "2026-12-05T04:31:17.679448+00:00",
+  "generated_at": "2026-12-05T05:30:13.825945+00:00",
   "status": "ACTIVE",
   "production_mode": "shadow_only",
   "production_changed": false,
@@ -211,9 +211,77 @@
     }
   },
   "tabpfn_native_ab": {
-    "status": "unavailable",
-    "reason": "tabpfn_not_installed_this_run",
-    "variants": {}
+    "status": "ok",
+    "variants": {
+      "native_300_e1": {
+        "status": "ok",
+        "train_rows": 300,
+        "n_estimators": 1,
+        "external_one_hot": false,
+        "categorical_features_indices": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "calibration": {
+          "n": 2757,
+          "coverage": 1.0,
+          "brier": 0.22514,
+          "log_loss": 0.64719,
+          "selected_n": 1299,
+          "selected_coverage": 0.4712,
+          "accuracy": 72.9,
+          "threshold": 65.0
+        },
+        "validation": {
+          "n": 2615,
+          "coverage": 1.0,
+          "brier": 0.20996,
+          "log_loss": 0.61157,
+          "selected_n": 1339,
+          "selected_coverage": 0.512,
+          "accuracy": 75.9,
+          "threshold": 65.0
+        }
+      },
+      "native_600_e4": {
+        "status": "ok",
+        "train_rows": 600,
+        "n_estimators": 4,
+        "external_one_hot": false,
+        "categorical_features_indices": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "calibration": {
+          "n": 2757,
+          "coverage": 1.0,
+          "brier": 0.21644,
+          "log_loss": 0.62439,
+          "selected_n": 1590,
+          "selected_coverage": 0.5767,
+          "accuracy": 72.6,
+          "threshold": 65.0
+        },
+        "validation": {
+          "n": 2615,
+          "coverage": 1.0,
+          "brier": 0.20607,
+          "log_loss": 0.60167,
+          "selected_n": 1568,
+          "selected_coverage": 0.5996,
+          "accuracy": 75.8,
+          "threshold": 65.0
+        }
+      }
+    }
   },
   "router_shadow": {
     "global_cal_champion": "current",
@@ -232,10 +300,10 @@
             "log_loss": 0.62056
           },
           "set1_total|CHALLENGER|HARD": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 610,
-            "brier": 0.18839,
-            "log_loss": 0.56341
+            "brier": 0.18801,
+            "log_loss": 0.56263
           },
           "game_state|CHALLENGER|HARD": {
             "model": "current",
@@ -250,10 +318,10 @@
             "log_loss": 0.52607
           },
           "set1_winner|CHALLENGER|HARD": {
-            "model": "direct_catboost",
+            "model": "native_600_e4",
             "cal_n": 49,
-            "brier": 0.25515,
-            "log_loss": 0.70354
+            "brier": 0.25473,
+            "log_loss": 0.70263
           },
           "match_total|ATP|HARD": {
             "model": "current",
@@ -262,10 +330,10 @@
             "log_loss": 0.5698
           },
           "set1_total|ATP|HARD": {
-            "model": "direct_catboost",
+            "model": "native_600_e4",
             "cal_n": 60,
-            "brier": 0.26866,
-            "log_loss": 0.73974
+            "brier": 0.25927,
+            "log_loss": 0.71815
           },
           "game_state|ATP|HARD": {
             "model": "current",
@@ -280,10 +348,10 @@
             "log_loss": 0.77037
           },
           "set1_total|ITF|CLAY": {
-            "model": "direct_catboost",
+            "model": "native_300_e1",
             "cal_n": 57,
-            "brier": 0.14041,
-            "log_loss": 0.45484
+            "brier": 0.132,
+            "log_loss": 0.42188
           },
           "match_total|CHALLENGER|CLAY": {
             "model": "current",
@@ -304,34 +372,34 @@
             "log_loss": 0.66523
           },
           "game_state|ITF|CLAY": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 54,
-            "brier": 0.23486,
-            "log_loss": 0.66124
+            "brier": 0.22206,
+            "log_loss": 0.63444
           },
           "set1_total|WTA|HARD": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 25,
-            "brier": 0.16028,
-            "log_loss": 0.50097
+            "brier": 0.15715,
+            "log_loss": 0.49332
           },
           "match_total|ITF|HARD": {
-            "model": "direct_catboost",
+            "model": "native_300_e1",
             "cal_n": 50,
-            "brier": 0.2619,
-            "log_loss": 0.72118
+            "brier": 0.25207,
+            "log_loss": 0.70124
           },
           "set1_total|ITF|HARD": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 92,
-            "brier": 0.17459,
-            "log_loss": 0.53255
+            "brier": 0.17167,
+            "log_loss": 0.52512
           },
           "game_state|ITF|HARD": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 87,
-            "brier": 0.23112,
-            "log_loss": 0.6537
+            "brier": 0.22773,
+            "log_loss": 0.64759
           }
         }
       },
@@ -378,10 +446,10 @@
             "log_loss": 0.5698
           },
           "set1_total|ATP": {
-            "model": "direct_catboost",
+            "model": "native_600_e4",
             "cal_n": 60,
-            "brier": 0.26866,
-            "log_loss": 0.73974
+            "brier": 0.25927,
+            "log_loss": 0.71815
           },
           "game_state|ATP": {
             "model": "current",
@@ -396,16 +464,16 @@
             "log_loss": 0.73884
           },
           "set1_total|ITF": {
-            "model": "direct_catboost",
+            "model": "native_600_e4",
             "cal_n": 149,
-            "brier": 0.16281,
-            "log_loss": 0.50613
+            "brier": 0.15997,
+            "log_loss": 0.49785
           },
           "game_state|ITF": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 141,
-            "brier": 0.23255,
-            "log_loss": 0.65659
+            "brier": 0.22566,
+            "log_loss": 0.64293
           }
         }
       },
@@ -421,10 +489,10 @@
             "log_loss": 0.62634
           },
           "set1_total": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 996,
-            "brier": 0.18877,
-            "log_loss": 0.56406
+            "brier": 0.18711,
+            "log_loss": 0.55978
           },
           "game_state": {
             "model": "current",
@@ -450,25 +518,27 @@
     "validation": {
       "n": 2615,
       "coverage": 1.0,
-      "brier": 0.20553,
-      "log_loss": 0.59989,
-      "selected_n": 1754,
-      "selected_coverage": 0.6707,
-      "accuracy": 74.7,
+      "brier": 0.20372,
+      "log_loss": 0.59581,
+      "selected_n": 1689,
+      "selected_coverage": 0.6459,
+      "accuracy": 75.4,
       "threshold": 65.0
     },
     "validation_model_usage": {
-      "current": 1895,
-      "direct_catboost": 720
+      "current": 1086,
+      "direct_catboost": 561,
+      "native_300_e1": 138,
+      "native_600_e4": 830
     },
     "policy": "calibration_only_champion_selection_hierarchical_fallback_validation_untouched"
   },
   "latest_production_tabpfn_snapshot": {
-    "n": 2665,
-    "brier": 0.21059,
-    "log_loss": 0.61057,
-    "selected_n": 1464,
-    "accuracy": 75.4,
+    "n": 2615,
+    "brier": 0.21491,
+    "log_loss": 0.63653,
+    "selected_n": 975,
+    "accuracy": 78.2,
     "threshold": 65.0
   },
   "notes": [
@@ -479,7 +549,9 @@
   ],
   "models_available_for_router": [
     "current",
-    "direct_catboost"
+    "direct_catboost",
+    "native_300_e1",
+    "native_600_e4"
   ],
   "promotion_gate": {
     "status": "shadow_only",
