@@ -1,6 +1,6 @@
 {
   "version": "v8.6-shadow",
-  "generated_at": "2026-12-06T21:29:44.283010+00:00",
+  "generated_at": "2026-12-06T22:03:40.257285+00:00",
   "status": "ACTIVE",
   "production_mode": "shadow_only",
   "production_changed": false,
@@ -211,9 +211,77 @@
     }
   },
   "tabpfn_native_ab": {
-    "status": "unavailable",
-    "reason": "tabpfn_not_installed_this_run",
-    "variants": {}
+    "status": "ok",
+    "variants": {
+      "native_300_e1": {
+        "status": "ok",
+        "train_rows": 300,
+        "n_estimators": 1,
+        "external_one_hot": false,
+        "categorical_features_indices": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "calibration": {
+          "n": 2745,
+          "coverage": 1.0,
+          "brier": 0.22233,
+          "log_loss": 0.63879,
+          "selected_n": 1099,
+          "selected_coverage": 0.4004,
+          "accuracy": 73.7,
+          "threshold": 65.0
+        },
+        "validation": {
+          "n": 2571,
+          "coverage": 1.0,
+          "brier": 0.21251,
+          "log_loss": 0.61551,
+          "selected_n": 1160,
+          "selected_coverage": 0.4512,
+          "accuracy": 75.1,
+          "threshold": 65.0
+        }
+      },
+      "native_600_e4": {
+        "status": "ok",
+        "train_rows": 600,
+        "n_estimators": 4,
+        "external_one_hot": false,
+        "categorical_features_indices": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "calibration": {
+          "n": 2745,
+          "coverage": 1.0,
+          "brier": 0.21849,
+          "log_loss": 0.62947,
+          "selected_n": 1540,
+          "selected_coverage": 0.561,
+          "accuracy": 73.3,
+          "threshold": 65.0
+        },
+        "validation": {
+          "n": 2571,
+          "coverage": 1.0,
+          "brier": 0.21007,
+          "log_loss": 0.61099,
+          "selected_n": 1525,
+          "selected_coverage": 0.5932,
+          "accuracy": 74.3,
+          "threshold": 65.0
+        }
+      }
+    }
   },
   "router_shadow": {
     "global_cal_champion": "current",
@@ -232,10 +300,10 @@
             "log_loss": 0.56977
           },
           "set1_total|ATP|HARD": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 60,
-            "brier": 0.27155,
-            "log_loss": 0.7509
+            "brier": 0.24494,
+            "log_loss": 0.68675
           },
           "game_state|ATP|HARD": {
             "model": "current",
@@ -250,10 +318,10 @@
             "log_loss": 0.60205
           },
           "set1_total|CHALLENGER|HARD": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 600,
-            "brier": 0.18864,
-            "log_loss": 0.56391
+            "brier": 0.18794,
+            "log_loss": 0.56273
           },
           "game_state|CHALLENGER|HARD": {
             "model": "current",
@@ -268,10 +336,10 @@
             "log_loss": 0.78001
           },
           "set1_total|ITF|CLAY": {
-            "model": "direct_catboost",
+            "model": "native_300_e1",
             "cal_n": 60,
-            "brier": 0.13395,
-            "log_loss": 0.43874
+            "brier": 0.1334,
+            "log_loss": 0.4274
           },
           "match_total|CHALLENGER|CLAY": {
             "model": "current",
@@ -292,16 +360,16 @@
             "log_loss": 0.66853
           },
           "game_state|ITF|CLAY": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 57,
-            "brier": 0.23543,
-            "log_loss": 0.66234
+            "brier": 0.21998,
+            "log_loss": 0.62957
           },
           "set1_total|WTA|HARD": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 25,
-            "brier": 0.16044,
-            "log_loss": 0.50141
+            "brier": 0.14778,
+            "log_loss": 0.47172
           },
           "set1_winner|CHALLENGER|HARD": {
             "model": "direct_catboost",
@@ -310,22 +378,22 @@
             "log_loss": 0.68835
           },
           "match_total|ITF|HARD": {
-            "model": "direct_catboost",
+            "model": "native_300_e1",
             "cal_n": 50,
-            "brier": 0.26253,
-            "log_loss": 0.72238
+            "brier": 0.24251,
+            "log_loss": 0.67868
           },
           "set1_total|ITF|HARD": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 92,
-            "brier": 0.17467,
-            "log_loss": 0.53277
+            "brier": 0.17377,
+            "log_loss": 0.52913
           },
           "game_state|ITF|HARD": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 87,
-            "brier": 0.23115,
-            "log_loss": 0.65377
+            "brier": 0.2293,
+            "log_loss": 0.65216
           },
           "match_winner|CHALLENGER|HARD": {
             "model": "direct_catboost",
@@ -348,10 +416,10 @@
             "log_loss": 0.56977
           },
           "set1_total|ATP": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 60,
-            "brier": 0.27155,
-            "log_loss": 0.7509
+            "brier": 0.24494,
+            "log_loss": 0.68675
           },
           "game_state|ATP": {
             "model": "current",
@@ -366,10 +434,10 @@
             "log_loss": 0.60045
           },
           "set1_total|CHALLENGER": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 755,
-            "brier": 0.18738,
-            "log_loss": 0.56069
+            "brier": 0.18735,
+            "log_loss": 0.56098
           },
           "game_state|CHALLENGER": {
             "model": "current",
@@ -402,10 +470,10 @@
             "log_loss": 0.65263
           },
           "game_state|ITF": {
-            "model": "current",
+            "model": "native_300_e1",
             "cal_n": 144,
-            "brier": 0.23284,
-            "log_loss": 0.65717
+            "brier": 0.22561,
+            "log_loss": 0.64322
           }
         }
       },
@@ -427,10 +495,10 @@
             "log_loss": 0.51113
           },
           "set1_total": {
-            "model": "current",
+            "model": "native_600_e4",
             "cal_n": 992,
-            "brier": 0.18826,
-            "log_loss": 0.5629
+            "brier": 0.18689,
+            "log_loss": 0.55952
           },
           "set1_winner": {
             "model": "direct_catboost",
@@ -450,25 +518,27 @@
     "validation": {
       "n": 2571,
       "coverage": 1.0,
-      "brier": 0.20658,
-      "log_loss": 0.60217,
-      "selected_n": 1726,
-      "selected_coverage": 0.6713,
-      "accuracy": 73.9,
+      "brier": 0.20461,
+      "log_loss": 0.59719,
+      "selected_n": 1617,
+      "selected_coverage": 0.6289,
+      "accuracy": 74.4,
       "threshold": 65.0
     },
     "validation_model_usage": {
-      "current": 1898,
-      "direct_catboost": 673
+      "current": 1054,
+      "direct_catboost": 594,
+      "native_300_e1": 211,
+      "native_600_e4": 712
     },
     "policy": "calibration_only_champion_selection_hierarchical_fallback_validation_untouched"
   },
   "latest_production_tabpfn_snapshot": {
-    "n": 2589,
-    "brier": 0.21757,
-    "log_loss": 0.63071,
-    "selected_n": 1097,
-    "accuracy": 76.6,
+    "n": 2571,
+    "brier": 0.21694,
+    "log_loss": 0.62617,
+    "selected_n": 1115,
+    "accuracy": 76.2,
     "threshold": 65.0
   },
   "notes": [
@@ -479,7 +549,9 @@
   ],
   "models_available_for_router": [
     "current",
-    "direct_catboost"
+    "direct_catboost",
+    "native_300_e1",
+    "native_600_e4"
   ],
   "promotion_gate": {
     "status": "shadow_only",
