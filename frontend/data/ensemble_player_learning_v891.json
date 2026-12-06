@@ -1,17 +1,17 @@
 {
   "version": "v8.9.1",
-  "generated_at": "2026-12-06T03:47:56.842166+00:00",
+  "generated_at": "2026-12-06T04:33:51.168943+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
   "auto_promotion": false,
   "training": {
-    "rows_total": 10917,
-    "matches_total": 2299,
-    "train_rows": 8830,
-    "train_matches": 1839,
-    "holdout_rows": 2087,
-    "holdout_matches": 460,
+    "rows_total": 10878,
+    "matches_total": 2291,
+    "train_rows": 8796,
+    "train_matches": 1832,
+    "holdout_rows": 2082,
+    "holdout_matches": 459,
     "chronological_match_split": "80/20",
     "leakage_policy": "policy_fit_train_only_holdout_untouched"
   },
@@ -19,12 +19,12 @@
     "version": "v8.9.1",
     "method": "hierarchical_segment_blend",
     "train_scope": "chronological_first_80pct_matches_only",
-    "global_alpha": 0.1,
+    "global_alpha": 0.075,
     "global_fit": {
-      "n": 8830,
-      "matches": 1839,
-      "brier": 0.21896,
-      "log_loss": 0.62902
+      "n": 8796,
+      "matches": 1832,
+      "brier": 0.21912,
+      "log_loss": 0.62934
     },
     "quality_caps": {
       "HIGH": 0.45,
@@ -62,70 +62,31 @@
         "shrink_n": 70.0,
         "specificity_weight": 1.0,
         "segments": {
-          "SET1_TOTAL": {
-            "fields": [
-              "market"
-            ],
-            "n": 3859,
-            "matches": 1830,
-            "raw_alpha": 0.125,
-            "alpha": 0.1247,
-            "reliability": 0.9873,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.19982,
-            "train_log_loss_at_raw_alpha": 0.58875
-          },
-          "SET2_WINNER": {
-            "fields": [
-              "market"
-            ],
-            "n": 171,
-            "matches": 171,
-            "raw_alpha": 0.0,
-            "alpha": 0.019,
-            "reliability": 0.8098,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.22869,
-            "train_log_loss_at_raw_alpha": 0.64938
-          },
-          "GAME_STATE": {
-            "fields": [
-              "market"
-            ],
-            "n": 4293,
-            "matches": 1492,
-            "raw_alpha": 0.075,
-            "alpha": 0.0753,
-            "reliability": 0.9873,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.23581,
-            "train_log_loss_at_raw_alpha": 0.66438
-          },
           "MATCH_WINNER": {
             "fields": [
               "market"
             ],
-            "n": 264,
-            "matches": 264,
+            "n": 262,
+            "matches": 262,
             "raw_alpha": 0.4,
-            "alpha": 0.3599,
-            "reliability": 0.8664,
+            "alpha": 0.3563,
+            "reliability": 0.8655,
             "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.207,
-            "train_log_loss_at_raw_alpha": 0.60459
+            "train_brier_at_raw_alpha": 0.20761,
+            "train_log_loss_at_raw_alpha": 0.60584
           },
-          "SET3_WINNER": {
+          "SET1_TOTAL": {
             "fields": [
               "market"
             ],
-            "n": 38,
-            "matches": 38,
-            "raw_alpha": 0.0,
-            "alpha": 0.0493,
-            "reliability": 0.5071,
+            "n": 3842,
+            "matches": 1823,
+            "raw_alpha": 0.15,
+            "alpha": 0.149,
+            "reliability": 0.9872,
             "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.25913,
-            "train_log_loss_at_raw_alpha": 0.71214
+            "train_brier_at_raw_alpha": 0.19979,
+            "train_log_loss_at_raw_alpha": 0.58866
           },
           "SET1_WINNER": {
             "fields": [
@@ -134,11 +95,50 @@
             "n": 205,
             "matches": 205,
             "raw_alpha": 0.3,
-            "alpha": 0.2671,
+            "alpha": 0.263,
             "reliability": 0.8353,
             "specificity_weight": 1.0,
             "train_brier_at_raw_alpha": 0.22473,
             "train_log_loss_at_raw_alpha": 0.64194
+          },
+          "GAME_STATE": {
+            "fields": [
+              "market"
+            ],
+            "n": 4280,
+            "matches": 1487,
+            "raw_alpha": 0.075,
+            "alpha": 0.075,
+            "reliability": 0.9873,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.23606,
+            "train_log_loss_at_raw_alpha": 0.66489
+          },
+          "SET2_WINNER": {
+            "fields": [
+              "market"
+            ],
+            "n": 170,
+            "matches": 170,
+            "raw_alpha": 0.0,
+            "alpha": 0.0143,
+            "reliability": 0.809,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.22942,
+            "train_log_loss_at_raw_alpha": 0.65091
+          },
+          "SET3_WINNER": {
+            "fields": [
+              "market"
+            ],
+            "n": 37,
+            "matches": 37,
+            "raw_alpha": 0.0,
+            "alpha": 0.0374,
+            "reliability": 0.5009,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.26291,
+            "train_log_loss_at_raw_alpha": 0.71995
           }
         }
       },
@@ -154,14 +154,14 @@
             "fields": [
               "surface"
             ],
-            "n": 6717,
-            "matches": 1397,
-            "raw_alpha": 0.075,
-            "alpha": 0.0753,
-            "reliability": 0.9888,
+            "n": 6683,
+            "matches": 1390,
+            "raw_alpha": 0.05,
+            "alpha": 0.0503,
+            "reliability": 0.9887,
             "specificity_weight": 0.85,
-            "train_brier_at_raw_alpha": 0.21979,
-            "train_log_loss_at_raw_alpha": 0.63082
+            "train_brier_at_raw_alpha": 0.22001,
+            "train_log_loss_at_raw_alpha": 0.63125
           },
           "CLAY": {
             "fields": [
@@ -170,7 +170,7 @@
             "n": 2080,
             "matches": 432,
             "raw_alpha": 0.125,
-            "alpha": 0.1241,
+            "alpha": 0.1232,
             "reliability": 0.9647,
             "specificity_weight": 0.85,
             "train_brier_at_raw_alpha": 0.21646,
@@ -183,7 +183,7 @@
             "n": 33,
             "matches": 10,
             "raw_alpha": 0.45,
-            "alpha": 0.2195,
+            "alpha": 0.203,
             "reliability": 0.3414,
             "specificity_weight": 0.85,
             "train_brier_at_raw_alpha": 0.19974,
@@ -199,31 +199,31 @@
         "shrink_n": 65.0,
         "specificity_weight": 1.0,
         "segments": {
-          "HIGH": {
-            "fields": [
-              "pi_quality"
-            ],
-            "n": 5333,
-            "matches": 1067,
-            "raw_alpha": 0.125,
-            "alpha": 0.1247,
-            "reliability": 0.9875,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.22049,
-            "train_log_loss_at_raw_alpha": 0.63216
-          },
           "MEDIUM": {
             "fields": [
               "pi_quality"
             ],
-            "n": 2379,
-            "matches": 472,
+            "n": 2384,
+            "matches": 473,
             "raw_alpha": 0.1,
-            "alpha": 0.1,
-            "reliability": 0.9723,
+            "alpha": 0.0993,
+            "reliability": 0.9724,
             "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.21499,
-            "train_log_loss_at_raw_alpha": 0.62068
+            "train_brier_at_raw_alpha": 0.21486,
+            "train_log_loss_at_raw_alpha": 0.62039
+          },
+          "HIGH": {
+            "fields": [
+              "pi_quality"
+            ],
+            "n": 5294,
+            "matches": 1059,
+            "raw_alpha": 0.125,
+            "alpha": 0.1244,
+            "reliability": 0.9874,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.22084,
+            "train_log_loss_at_raw_alpha": 0.63289
           },
           "N/D": {
             "fields": [
@@ -232,7 +232,7 @@
             "n": 678,
             "matches": 213,
             "raw_alpha": 0.125,
-            "alpha": 0.1231,
+            "alpha": 0.1213,
             "reliability": 0.9253,
             "specificity_weight": 1.0,
             "train_brier_at_raw_alpha": 0.21265,
@@ -245,7 +245,7 @@
             "n": 440,
             "matches": 87,
             "raw_alpha": 0.0,
-            "alpha": 0.0134,
+            "alpha": 0.01,
             "reliability": 0.8663,
             "specificity_weight": 1.0,
             "train_brier_at_raw_alpha": 0.23068,
@@ -262,61 +262,33 @@
         "shrink_n": 110.0,
         "specificity_weight": 1.35,
         "segments": {
-          "SET1_TOTAL||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 2940,
-            "matches": 1388,
-            "raw_alpha": 0.0,
-            "alpha": 0.0023,
-            "reliability": 0.9769,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.20072,
-            "train_log_loss_at_raw_alpha": 0.5907
-          },
-          "SET2_WINNER||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 127,
-            "matches": 127,
-            "raw_alpha": 0.125,
-            "alpha": 0.1174,
-            "reliability": 0.6947,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.22739,
-            "train_log_loss_at_raw_alpha": 0.6471
-          },
-          "GAME_STATE||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 3269,
-            "matches": 1137,
-            "raw_alpha": 0.075,
-            "alpha": 0.0756,
-            "reliability": 0.9776,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.23665,
-            "train_log_loss_at_raw_alpha": 0.66613
-          },
           "MATCH_WINNER||HARD": {
             "fields": [
               "market",
               "surface"
             ],
-            "n": 195,
-            "matches": 195,
+            "n": 193,
+            "matches": 193,
             "raw_alpha": 0.45,
-            "alpha": 0.3703,
-            "reliability": 0.7723,
+            "alpha": 0.364,
+            "reliability": 0.7706,
             "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.20523,
-            "train_log_loss_at_raw_alpha": 0.6011
+            "train_brier_at_raw_alpha": 0.20606,
+            "train_log_loss_at_raw_alpha": 0.60279
+          },
+          "SET1_TOTAL||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 2923,
+            "matches": 1381,
+            "raw_alpha": 0.0,
+            "alpha": 0.0017,
+            "reliability": 0.9768,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.2007,
+            "train_log_loss_at_raw_alpha": 0.59064
           },
           "SET1_WINNER||HARD": {
             "fields": [
@@ -326,11 +298,39 @@
             "n": 155,
             "matches": 155,
             "raw_alpha": 0.0,
-            "alpha": 0.0268,
+            "alpha": 0.0201,
             "reliability": 0.7324,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.23098,
             "train_log_loss_at_raw_alpha": 0.65529
+          },
+          "GAME_STATE||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 3256,
+            "matches": 1132,
+            "raw_alpha": 0.075,
+            "alpha": 0.075,
+            "reliability": 0.9775,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.23698,
+            "train_log_loss_at_raw_alpha": 0.66681
+          },
+          "SET2_WINNER||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 126,
+            "matches": 126,
+            "raw_alpha": 0.125,
+            "alpha": 0.1097,
+            "reliability": 0.6932,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.22838,
+            "train_log_loss_at_raw_alpha": 0.64917
           },
           "SET1_TOTAL||CLAY": {
             "fields": [
@@ -340,7 +340,7 @@
             "n": 898,
             "matches": 432,
             "raw_alpha": 0.45,
-            "alpha": 0.4251,
+            "alpha": 0.4233,
             "reliability": 0.9289,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.19591,
@@ -354,7 +354,7 @@
             "n": 1012,
             "matches": 351,
             "raw_alpha": 0.075,
-            "alpha": 0.0767,
+            "alpha": 0.075,
             "reliability": 0.9313,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.23339,
@@ -368,7 +368,7 @@
             "n": 69,
             "matches": 69,
             "raw_alpha": 0.0,
-            "alpha": 0.0434,
+            "alpha": 0.0325,
             "reliability": 0.5661,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.21101,
@@ -382,7 +382,7 @@
             "n": 50,
             "matches": 50,
             "raw_alpha": 0.45,
-            "alpha": 0.2729,
+            "alpha": 0.2603,
             "reliability": 0.4941,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.20369,
@@ -396,7 +396,7 @@
             "n": 44,
             "matches": 44,
             "raw_alpha": 0.0,
-            "alpha": 0.0534,
+            "alpha": 0.0401,
             "reliability": 0.4656,
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.23217,
@@ -413,62 +413,6 @@
         "shrink_n": 95.0,
         "specificity_weight": 1.3,
         "segments": {
-          "SET1_TOTAL||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 2255,
-            "matches": 1060,
-            "raw_alpha": 0.1,
-            "alpha": 0.1,
-            "reliability": 0.9732,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.20076,
-            "train_log_loss_at_raw_alpha": 0.59063
-          },
-          "SET2_WINNER||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 94,
-            "matches": 94,
-            "raw_alpha": 0.0,
-            "alpha": 0.0342,
-            "reliability": 0.6579,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.26956,
-            "train_log_loss_at_raw_alpha": 0.73343
-          },
-          "GAME_STATE||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 2672,
-            "matches": 932,
-            "raw_alpha": 0.15,
-            "alpha": 0.1488,
-            "reliability": 0.9754,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.23539,
-            "train_log_loss_at_raw_alpha": 0.6635
-          },
-          "MATCH_WINNER||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 157,
-            "matches": 157,
-            "raw_alpha": 0.275,
-            "alpha": 0.2324,
-            "reliability": 0.7563,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.22016,
-            "train_log_loss_at_raw_alpha": 0.63218
-          },
           "MATCH_WINNER||MEDIUM": {
             "fields": [
               "market",
@@ -477,7 +421,7 @@
             "n": 91,
             "matches": 91,
             "raw_alpha": 0.45,
-            "alpha": 0.3279,
+            "alpha": 0.3192,
             "reliability": 0.6512,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.18621,
@@ -488,14 +432,14 @@
               "market",
               "pi_quality"
             ],
-            "n": 974,
-            "matches": 471,
-            "raw_alpha": 0.125,
-            "alpha": 0.1235,
-            "reliability": 0.9407,
+            "n": 976,
+            "matches": 472,
+            "raw_alpha": 0.1,
+            "alpha": 0.0985,
+            "reliability": 0.9408,
             "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.19349,
-            "train_log_loss_at_raw_alpha": 0.57526
+            "train_brier_at_raw_alpha": 0.19322,
+            "train_log_loss_at_raw_alpha": 0.57466
           },
           "SET1_WINNER||MEDIUM": {
             "fields": [
@@ -505,7 +449,7 @@
             "n": 58,
             "matches": 58,
             "raw_alpha": 0.0,
-            "alpha": 0.0447,
+            "alpha": 0.0336,
             "reliability": 0.5526,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.2414,
@@ -516,14 +460,70 @@
               "market",
               "pi_quality"
             ],
-            "n": 1178,
-            "matches": 408,
-            "raw_alpha": 0.075,
-            "alpha": 0.0764,
-            "reliability": 0.9459,
+            "n": 1181,
+            "matches": 409,
+            "raw_alpha": 0.05,
+            "alpha": 0.0514,
+            "reliability": 0.946,
             "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.23478,
-            "train_log_loss_at_raw_alpha": 0.66216
+            "train_brier_at_raw_alpha": 0.23473,
+            "train_log_loss_at_raw_alpha": 0.66202
+          },
+          "SET1_TOTAL||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 2236,
+            "matches": 1052,
+            "raw_alpha": 0.125,
+            "alpha": 0.1236,
+            "reliability": 0.973,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.20083,
+            "train_log_loss_at_raw_alpha": 0.5908
+          },
+          "GAME_STATE||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 2656,
+            "matches": 926,
+            "raw_alpha": 0.125,
+            "alpha": 0.1238,
+            "reliability": 0.9752,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.23583,
+            "train_log_loss_at_raw_alpha": 0.6644
+          },
+          "MATCH_WINNER||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 155,
+            "matches": 155,
+            "raw_alpha": 0.225,
+            "alpha": 0.1881,
+            "reliability": 0.7541,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.22131,
+            "train_log_loss_at_raw_alpha": 0.63456
+          },
+          "SET2_WINNER||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 93,
+            "matches": 93,
+            "raw_alpha": 0.0,
+            "alpha": 0.0258,
+            "reliability": 0.6557,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.27134,
+            "train_log_loss_at_raw_alpha": 0.73713
           },
           "SET1_TOTAL||N/D": {
             "fields": [
@@ -533,7 +533,7 @@
             "n": 451,
             "matches": 213,
             "raw_alpha": 0.325,
-            "alpha": 0.2981,
+            "alpha": 0.2951,
             "reliability": 0.8804,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.2025,
@@ -547,7 +547,7 @@
             "n": 63,
             "matches": 63,
             "raw_alpha": 0.45,
-            "alpha": 0.2999,
+            "alpha": 0.2892,
             "reliability": 0.5712,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.1786,
@@ -561,7 +561,7 @@
             "n": 179,
             "matches": 86,
             "raw_alpha": 0.0,
-            "alpha": 0.025,
+            "alpha": 0.0188,
             "reliability": 0.7495,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.21465,
@@ -575,7 +575,7 @@
             "n": 134,
             "matches": 134,
             "raw_alpha": 0.425,
-            "alpha": 0.3366,
+            "alpha": 0.3298,
             "reliability": 0.7279,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.2131,
@@ -589,7 +589,7 @@
             "n": 227,
             "matches": 77,
             "raw_alpha": 0.0,
-            "alpha": 0.0228,
+            "alpha": 0.0171,
             "reliability": 0.7723,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.23172,
@@ -603,7 +603,7 @@
             "n": 216,
             "matches": 75,
             "raw_alpha": 0.0,
-            "alpha": 0.0235,
+            "alpha": 0.0176,
             "reliability": 0.765,
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.24855,
@@ -620,33 +620,33 @@
         "shrink_n": 105.0,
         "specificity_weight": 1.15,
         "segments": {
-          "HARD||HIGH": {
-            "fields": [
-              "surface",
-              "pi_quality"
-            ],
-            "n": 4107,
-            "matches": 827,
-            "raw_alpha": 0.025,
-            "alpha": 0.0266,
-            "reliability": 0.9792,
-            "specificity_weight": 1.15,
-            "train_brier_at_raw_alpha": 0.22176,
-            "train_log_loss_at_raw_alpha": 0.63486
-          },
           "HARD||MEDIUM": {
             "fields": [
               "surface",
               "pi_quality"
             ],
-            "n": 1763,
-            "matches": 351,
+            "n": 1768,
+            "matches": 352,
             "raw_alpha": 0.175,
-            "alpha": 0.1715,
-            "reliability": 0.9527,
+            "alpha": 0.1703,
+            "reliability": 0.9528,
             "specificity_weight": 1.15,
-            "train_brier_at_raw_alpha": 0.2137,
-            "train_log_loss_at_raw_alpha": 0.61805
+            "train_brier_at_raw_alpha": 0.21354,
+            "train_log_loss_at_raw_alpha": 0.61768
+          },
+          "HARD||HIGH": {
+            "fields": [
+              "surface",
+              "pi_quality"
+            ],
+            "n": 4068,
+            "matches": 819,
+            "raw_alpha": 0.0,
+            "alpha": 0.0016,
+            "reliability": 0.979,
+            "specificity_weight": 1.15,
+            "train_brier_at_raw_alpha": 0.22221,
+            "train_log_loss_at_raw_alpha": 0.63577
           },
           "HARD||N/D": {
             "fields": [
@@ -656,7 +656,7 @@
             "n": 486,
             "matches": 147,
             "raw_alpha": 0.075,
-            "alpha": 0.0783,
+            "alpha": 0.075,
             "reliability": 0.8665,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.2167,
@@ -670,7 +670,7 @@
             "n": 159,
             "matches": 56,
             "raw_alpha": 0.2,
-            "alpha": 0.1694,
+            "alpha": 0.1618,
             "reliability": 0.6941,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.20192,
@@ -684,7 +684,7 @@
             "n": 616,
             "matches": 121,
             "raw_alpha": 0.0,
-            "alpha": 0.0125,
+            "alpha": 0.0094,
             "reliability": 0.8751,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.21784,
@@ -698,7 +698,7 @@
             "n": 1226,
             "matches": 240,
             "raw_alpha": 0.35,
-            "alpha": 0.3332,
+            "alpha": 0.3316,
             "reliability": 0.9329,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.21526,
@@ -712,7 +712,7 @@
             "n": 361,
             "matches": 72,
             "raw_alpha": 0.0,
-            "alpha": 0.0195,
+            "alpha": 0.0146,
             "reliability": 0.8053,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.22982,
@@ -726,7 +726,7 @@
             "n": 79,
             "matches": 15,
             "raw_alpha": 0.0,
-            "alpha": 0.0529,
+            "alpha": 0.0397,
             "reliability": 0.4712,
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.23461,
@@ -742,10 +742,10 @@
     "train_scope": "chronological_first_80pct_matches_only",
     "global_alpha": 0.1,
     "global_fit": {
-      "n": 10917,
-      "matches": 2299,
-      "brier": 0.21831,
-      "log_loss": 0.62769
+      "n": 10878,
+      "matches": 2291,
+      "brier": 0.21847,
+      "log_loss": 0.62802
     },
     "quality_caps": {
       "HIGH": 0.45,
@@ -783,70 +783,31 @@
         "shrink_n": 70.0,
         "specificity_weight": 1.0,
         "segments": {
-          "SET1_TOTAL": {
-            "fields": [
-              "market"
-            ],
-            "n": 4810,
-            "matches": 2287,
-            "raw_alpha": 0.1,
-            "alpha": 0.1,
-            "reliability": 0.9898,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.19854,
-            "train_log_loss_at_raw_alpha": 0.58617
-          },
-          "SET2_WINNER": {
-            "fields": [
-              "market"
-            ],
-            "n": 199,
-            "matches": 199,
-            "raw_alpha": 0.025,
-            "alpha": 0.0376,
-            "reliability": 0.8314,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.22404,
-            "train_log_loss_at_raw_alpha": 0.63978
-          },
-          "GAME_STATE": {
-            "fields": [
-              "market"
-            ],
-            "n": 5272,
-            "matches": 1840,
-            "raw_alpha": 0.1,
-            "alpha": 0.1,
-            "reliability": 0.9897,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.23709,
-            "train_log_loss_at_raw_alpha": 0.66709
-          },
           "MATCH_WINNER": {
             "fields": [
               "market"
             ],
-            "n": 334,
-            "matches": 334,
-            "raw_alpha": 0.375,
-            "alpha": 0.345,
-            "reliability": 0.8908,
+            "n": 332,
+            "matches": 332,
+            "raw_alpha": 0.35,
+            "alpha": 0.3225,
+            "reliability": 0.8902,
             "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.19559,
-            "train_log_loss_at_raw_alpha": 0.58026
+            "train_brier_at_raw_alpha": 0.19599,
+            "train_log_loss_at_raw_alpha": 0.58109
           },
-          "SET3_WINNER": {
+          "SET1_TOTAL": {
             "fields": [
               "market"
             ],
-            "n": 40,
-            "matches": 40,
-            "raw_alpha": 0.0,
-            "alpha": 0.0481,
-            "reliability": 0.519,
+            "n": 4791,
+            "matches": 2279,
+            "raw_alpha": 0.125,
+            "alpha": 0.1247,
+            "reliability": 0.9897,
             "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.25283,
-            "train_log_loss_at_raw_alpha": 0.69924
+            "train_brier_at_raw_alpha": 0.19856,
+            "train_log_loss_at_raw_alpha": 0.58623
           },
           "SET1_WINNER": {
             "fields": [
@@ -860,6 +821,45 @@
             "specificity_weight": 1.0,
             "train_brier_at_raw_alpha": 0.22206,
             "train_log_loss_at_raw_alpha": 0.63612
+          },
+          "GAME_STATE": {
+            "fields": [
+              "market"
+            ],
+            "n": 5256,
+            "matches": 1834,
+            "raw_alpha": 0.1,
+            "alpha": 0.1,
+            "reliability": 0.9896,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.23731,
+            "train_log_loss_at_raw_alpha": 0.66755
+          },
+          "SET2_WINNER": {
+            "fields": [
+              "market"
+            ],
+            "n": 198,
+            "matches": 198,
+            "raw_alpha": 0.0,
+            "alpha": 0.0169,
+            "reliability": 0.8307,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.22465,
+            "train_log_loss_at_raw_alpha": 0.64104
+          },
+          "SET3_WINNER": {
+            "fields": [
+              "market"
+            ],
+            "n": 39,
+            "matches": 39,
+            "raw_alpha": 0.0,
+            "alpha": 0.0487,
+            "reliability": 0.5131,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.25627,
+            "train_log_loss_at_raw_alpha": 0.70632
           }
         }
       },
@@ -875,14 +875,14 @@
             "fields": [
               "surface"
             ],
-            "n": 8350,
-            "matches": 1762,
+            "n": 8311,
+            "matches": 1754,
             "raw_alpha": 0.1,
             "alpha": 0.1,
             "reliability": 0.991,
             "specificity_weight": 0.85,
-            "train_brier_at_raw_alpha": 0.21911,
-            "train_log_loss_at_raw_alpha": 0.62949
+            "train_brier_at_raw_alpha": 0.21933,
+            "train_log_loss_at_raw_alpha": 0.62993
           },
           "CLAY": {
             "fields": [
@@ -920,19 +920,6 @@
         "shrink_n": 65.0,
         "specificity_weight": 1.0,
         "segments": {
-          "HIGH": {
-            "fields": [
-              "pi_quality"
-            ],
-            "n": 6377,
-            "matches": 1275,
-            "raw_alpha": 0.15,
-            "alpha": 0.1495,
-            "reliability": 0.9895,
-            "specificity_weight": 1.0,
-            "train_brier_at_raw_alpha": 0.22011,
-            "train_log_loss_at_raw_alpha": 0.63153
-          },
           "MEDIUM": {
             "fields": [
               "pi_quality"
@@ -945,6 +932,19 @@
             "specificity_weight": 1.0,
             "train_brier_at_raw_alpha": 0.21422,
             "train_log_loss_at_raw_alpha": 0.61896
+          },
+          "HIGH": {
+            "fields": [
+              "pi_quality"
+            ],
+            "n": 6338,
+            "matches": 1267,
+            "raw_alpha": 0.15,
+            "alpha": 0.1495,
+            "reliability": 0.9895,
+            "specificity_weight": 1.0,
+            "train_brier_at_raw_alpha": 0.2204,
+            "train_log_loss_at_raw_alpha": 0.63214
           },
           "N/D": {
             "fields": [
@@ -983,61 +983,33 @@
         "shrink_n": 110.0,
         "specificity_weight": 1.35,
         "segments": {
-          "SET1_TOTAL||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 3685,
-            "matches": 1751,
-            "raw_alpha": 0.0,
-            "alpha": 0.0019,
-            "reliability": 0.9815,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.20021,
-            "train_log_loss_at_raw_alpha": 0.58987
-          },
-          "SET2_WINNER||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 149,
-            "matches": 149,
-            "raw_alpha": 0.45,
-            "alpha": 0.3538,
-            "reliability": 0.7252,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.21722,
-            "train_log_loss_at_raw_alpha": 0.62582
-          },
-          "GAME_STATE||HARD": {
-            "fields": [
-              "market",
-              "surface"
-            ],
-            "n": 4042,
-            "matches": 1409,
-            "raw_alpha": 0.125,
-            "alpha": 0.1245,
-            "reliability": 0.9818,
-            "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.23724,
-            "train_log_loss_at_raw_alpha": 0.66741
-          },
           "MATCH_WINNER||HARD": {
             "fields": [
               "market",
               "surface"
             ],
-            "n": 247,
-            "matches": 247,
+            "n": 245,
+            "matches": 245,
             "raw_alpha": 0.45,
-            "alpha": 0.3832,
-            "reliability": 0.8092,
+            "alpha": 0.3828,
+            "reliability": 0.808,
             "specificity_weight": 1.35,
-            "train_brier_at_raw_alpha": 0.19228,
-            "train_log_loss_at_raw_alpha": 0.57346
+            "train_brier_at_raw_alpha": 0.19282,
+            "train_log_loss_at_raw_alpha": 0.57456
+          },
+          "SET1_TOTAL||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 3666,
+            "matches": 1743,
+            "raw_alpha": 0.025,
+            "alpha": 0.0264,
+            "reliability": 0.9814,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.20027,
+            "train_log_loss_at_raw_alpha": 0.58998
           },
           "SET1_WINNER||HARD": {
             "fields": [
@@ -1052,6 +1024,34 @@
             "specificity_weight": 1.35,
             "train_brier_at_raw_alpha": 0.2303,
             "train_log_loss_at_raw_alpha": 0.65348
+          },
+          "GAME_STATE||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 4026,
+            "matches": 1403,
+            "raw_alpha": 0.1,
+            "alpha": 0.1,
+            "reliability": 0.9817,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.23753,
+            "train_log_loss_at_raw_alpha": 0.668
+          },
+          "SET2_WINNER||HARD": {
+            "fields": [
+              "market",
+              "surface"
+            ],
+            "n": 148,
+            "matches": 148,
+            "raw_alpha": 0.45,
+            "alpha": 0.3534,
+            "reliability": 0.7239,
+            "specificity_weight": 1.35,
+            "train_brier_at_raw_alpha": 0.21803,
+            "train_log_loss_at_raw_alpha": 0.62751
           },
           "SET1_TOTAL||CLAY": {
             "fields": [
@@ -1134,62 +1134,6 @@
         "shrink_n": 95.0,
         "specificity_weight": 1.3,
         "segments": {
-          "SET1_TOTAL||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 2685,
-            "matches": 1268,
-            "raw_alpha": 0.1,
-            "alpha": 0.1,
-            "reliability": 0.9774,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.2004,
-            "train_log_loss_at_raw_alpha": 0.59025
-          },
-          "SET2_WINNER||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 107,
-            "matches": 107,
-            "raw_alpha": 0.0,
-            "alpha": 0.0316,
-            "reliability": 0.6844,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.25369,
-            "train_log_loss_at_raw_alpha": 0.70059
-          },
-          "GAME_STATE||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 3193,
-            "matches": 1115,
-            "raw_alpha": 0.2,
-            "alpha": 0.1979,
-            "reliability": 0.9793,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.2367,
-            "train_log_loss_at_raw_alpha": 0.66631
-          },
-          "MATCH_WINNER||HIGH": {
-            "fields": [
-              "market",
-              "pi_quality"
-            ],
-            "n": 199,
-            "matches": 199,
-            "raw_alpha": 0.45,
-            "alpha": 0.3783,
-            "reliability": 0.7952,
-            "specificity_weight": 1.3,
-            "train_brier_at_raw_alpha": 0.20355,
-            "train_log_loss_at_raw_alpha": 0.59703
-          },
           "MATCH_WINNER||MEDIUM": {
             "fields": [
               "market",
@@ -1245,6 +1189,62 @@
             "specificity_weight": 1.3,
             "train_brier_at_raw_alpha": 0.23638,
             "train_log_loss_at_raw_alpha": 0.66545
+          },
+          "SET1_TOTAL||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 2666,
+            "matches": 1260,
+            "raw_alpha": 0.125,
+            "alpha": 0.1244,
+            "reliability": 0.9772,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.20045,
+            "train_log_loss_at_raw_alpha": 0.59038
+          },
+          "GAME_STATE||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 3177,
+            "matches": 1109,
+            "raw_alpha": 0.175,
+            "alpha": 0.1734,
+            "reliability": 0.9792,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.23709,
+            "train_log_loss_at_raw_alpha": 0.6671
+          },
+          "MATCH_WINNER||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 197,
+            "matches": 197,
+            "raw_alpha": 0.45,
+            "alpha": 0.3778,
+            "reliability": 0.7937,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.20434,
+            "train_log_loss_at_raw_alpha": 0.59865
+          },
+          "SET2_WINNER||HIGH": {
+            "fields": [
+              "market",
+              "pi_quality"
+            ],
+            "n": 106,
+            "matches": 106,
+            "raw_alpha": 0.0,
+            "alpha": 0.0317,
+            "reliability": 0.6825,
+            "specificity_weight": 1.3,
+            "train_brier_at_raw_alpha": 0.2551,
+            "train_log_loss_at_raw_alpha": 0.70352
           },
           "SET1_TOTAL||N/D": {
             "fields": [
@@ -1341,20 +1341,6 @@
         "shrink_n": 105.0,
         "specificity_weight": 1.15,
         "segments": {
-          "HARD||HIGH": {
-            "fields": [
-              "surface",
-              "pi_quality"
-            ],
-            "n": 4886,
-            "matches": 983,
-            "raw_alpha": 0.075,
-            "alpha": 0.0754,
-            "reliability": 0.9825,
-            "specificity_weight": 1.15,
-            "train_brier_at_raw_alpha": 0.22137,
-            "train_log_loss_at_raw_alpha": 0.63431
-          },
           "HARD||MEDIUM": {
             "fields": [
               "surface",
@@ -1368,6 +1354,20 @@
             "specificity_weight": 1.15,
             "train_brier_at_raw_alpha": 0.21348,
             "train_log_loss_at_raw_alpha": 0.61746
+          },
+          "HARD||HIGH": {
+            "fields": [
+              "surface",
+              "pi_quality"
+            ],
+            "n": 4847,
+            "matches": 975,
+            "raw_alpha": 0.075,
+            "alpha": 0.0754,
+            "reliability": 0.9823,
+            "specificity_weight": 1.15,
+            "train_brier_at_raw_alpha": 0.22175,
+            "train_log_loss_at_raw_alpha": 0.63511
           },
           "HARD||N/D": {
             "fields": [
@@ -1459,128 +1459,128 @@
   },
   "holdout": {
     "ensemble_player_learning": {
-      "n": 2087,
-      "selected_n": 1082,
+      "n": 2082,
+      "selected_n": 1079,
       "accuracy": 74.6,
-      "brier": 0.21556,
-      "log_loss": 0.62209,
+      "brier": 0.21576,
+      "log_loss": 0.62251,
       "avg_probability": 59.4
     },
     "baselines": {
       "ensemble": {
-        "n": 2087,
-        "selected_n": 1089,
+        "n": 2082,
+        "selected_n": 1087,
         "accuracy": 74.1,
-        "brier": 0.21589,
-        "log_loss": 0.6227,
+        "brier": 0.21604,
+        "log_loss": 0.62305,
         "avg_probability": 59.8
       },
       "fixed_ensemble_player_formula": {
-        "n": 2087,
-        "selected_n": 1077,
-        "accuracy": 74.6,
-        "brier": 0.21536,
-        "log_loss": 0.62166,
+        "n": 2082,
+        "selected_n": 1075,
+        "accuracy": 74.5,
+        "brier": 0.21551,
+        "log_loss": 0.62199,
         "avg_probability": 59.2
       },
       "player_formula": {
-        "n": 2087,
-        "selected_n": 966,
+        "n": 2082,
+        "selected_n": 965,
         "accuracy": 74.6,
-        "brier": 0.22379,
-        "log_loss": 0.64785,
+        "brier": 0.22387,
+        "log_loss": 0.64807,
         "avg_probability": 55.1
       },
       "catboost": {
-        "n": 2087,
-        "selected_n": 1058,
-        "accuracy": 74.4,
-        "brier": 0.21539,
-        "log_loss": 0.62154,
-        "avg_probability": 60.3
+        "n": 2082,
+        "selected_n": 1056,
+        "accuracy": 74.3,
+        "brier": 0.21555,
+        "log_loss": 0.62191,
+        "avg_probability": 60.4
       }
     },
     "alpha_summary": {
-      "avg": 0.0984,
-      "min": 0.049,
-      "max": 0.2222
+      "avg": 0.0909,
+      "min": 0.0438,
+      "max": 0.2149
     },
     "segments": {
       "market": {
+        "MATCH_WINNER": {
+          "n": 70,
+          "selected_n": 59,
+          "accuracy": 88.1,
+          "brier": 0.15238,
+          "log_loss": 0.48755,
+          "avg_probability": 69.2
+        },
         "SET1_TOTAL": {
-          "n": 951,
-          "selected_n": 897,
-          "accuracy": 74.7,
-          "brier": 0.19329,
-          "log_loss": 0.57566,
+          "n": 949,
+          "selected_n": 895,
+          "accuracy": 74.6,
+          "brier": 0.19355,
+          "log_loss": 0.57625,
           "avg_probability": 72.1
         },
         "GAME_STATE": {
-          "n": 979,
-          "selected_n": 64,
-          "accuracy": 62.5,
-          "brier": 0.24271,
-          "log_loss": 0.67889,
-          "avg_probability": 45.6
-        },
-        "MATCH_WINNER": {
-          "n": 70,
-          "selected_n": 60,
-          "accuracy": 86.7,
-          "brier": 0.15234,
-          "log_loss": 0.4875,
-          "avg_probability": 69.2
+          "n": 976,
+          "selected_n": 65,
+          "accuracy": 63.1,
+          "brier": 0.2429,
+          "log_loss": 0.67929,
+          "avg_probability": 45.7
         },
         "SET2_WINNER": {
           "n": 28,
           "selected_n": 12,
           "accuracy": 91.7,
-          "brier": 0.19462,
-          "log_loss": 0.57884,
+          "brier": 0.19476,
+          "log_loss": 0.57914,
           "avg_probability": 64.6
         },
         "SET1_WINNER": {
           "n": 57,
-          "selected_n": 49,
-          "accuracy": 69.4,
-          "brier": 0.21199,
-          "log_loss": 0.61387,
-          "avg_probability": 68.2
+          "selected_n": 48,
+          "accuracy": 68.8,
+          "brier": 0.21196,
+          "log_loss": 0.61377,
+          "avg_probability": 68.1
         }
       },
       "surface": {
         "HARD": {
-          "n": 1633,
-          "selected_n": 856,
+          "n": 1628,
+          "selected_n": 853,
           "accuracy": 73.4,
-          "brier": 0.21636,
-          "log_loss": 0.62406,
-          "avg_probability": 59.9
+          "brier": 0.21661,
+          "log_loss": 0.6246,
+          "avg_probability": 60.0
         },
         "CLAY": {
           "n": 454,
           "selected_n": 226,
           "accuracy": 79.2,
-          "brier": 0.21269,
-          "log_loss": 0.61498,
-          "avg_probability": 57.5
+          "brier": 0.21272,
+          "log_loss": 0.61503,
+          "avg_probability": 57.6
         }
       },
       "quality": {
         "MEDIUM": {
-          "n": 650,
-          "selected_n": 312,
-          "accuracy": 77.9,
-          "brier": 0.2115,
-          "log_loss": 0.61285,
-          "avg_probability": 58.1
+          "n": 645,
+          "selected_n": 309,
+          "accuracy": 77.7,
+          "brier": 0.21195,
+          "log_loss": 0.61385,
+          "avg_probability": 58.2
         },
         "HIGH": {
           "n": 1044,
-          "selected_n": 539,
-          "accuracy": 74.0,
-          "brier": 0.21832,
-          "log_loss": 0.62855,
+          "selected_n": 540,
+          "accuracy": 74.1,
+          "brier": 0.21839,
+          "log_loss": 0.6287,
           "avg_probability": 59.9
         },
         "N/D": {
@@ -1593,11 +1593,11 @@
         },
         "LOW": {
           "n": 197,
-          "selected_n": 93,
-          "accuracy": 73.1,
-          "brier": 0.20789,
-          "log_loss": 0.60472,
-          "avg_probability": 56.9
+          "selected_n": 92,
+          "accuracy": 73.9,
+          "brier": 0.20797,
+          "log_loss": 0.6049,
+          "avg_probability": 57.0
         }
       }
     }
@@ -1607,11 +1607,11 @@
     "production_influence": false,
     "auto_promotion": false,
     "comparison_baseline": "fixed_ensemble_player_formula",
-    "brier_gain": -0.0002,
-    "log_loss_gain": -0.00043,
-    "accuracy_delta_pp": 0.0,
+    "brier_gain": -0.00025,
+    "log_loss_gain": -0.00052,
+    "accuracy_delta_pp": 0.1,
     "reason": "shadow_only_manual_gate"
   },
-  "current_scored_signals": 170,
+  "current_scored_signals": 264,
   "note": "Ensemble + Player Learning uczy udziału Player Intelligence z historii, rynku, nawierzchni i jakości profilu. Działa wyłącznie w SHADOW i nie zmienia Ensemble, Generatora, Adaptive PROD ani final_score."
 }
