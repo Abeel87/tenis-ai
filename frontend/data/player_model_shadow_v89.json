@@ -1,18 +1,18 @@
 {
   "version": "v8.9",
-  "generated_at": "2026-12-08T00:08:16.413929+00:00",
+  "generated_at": "2026-12-08T00:49:47.547824+00:00",
   "mode": "SHADOW",
   "status": "ACTIVE_SHADOW",
   "production_influence": false,
   "auto_promotion": false,
   "training": {
-    "rows_total": 10732,
-    "matches_total": 2264,
-    "train_rows": 8714,
-    "train_matches": 1811,
-    "holdout_rows": 2018,
+    "rows_total": 10661,
+    "matches_total": 2262,
+    "train_rows": 8701,
+    "train_matches": 1809,
+    "holdout_rows": 1960,
     "holdout_matches": 453,
-    "rows_with_granular_pi_features": 10732,
+    "rows_with_granular_pi_features": 10661,
     "granular_feature_share": 1.0,
     "chronological_match_split": "80/20"
   },
@@ -43,106 +43,106 @@
   },
   "holdout": {
     "player_catboost_shadow": {
-      "n": 2018,
-      "selected_n": 1116,
-      "accuracy": 73.4,
-      "brier": 0.21612,
-      "log_loss": 0.62386,
-      "avg_probability": 60.7
+      "n": 1960,
+      "selected_n": 1080,
+      "accuracy": 74.1,
+      "brier": 0.21481,
+      "log_loss": 0.62142,
+      "avg_probability": 60.9
     },
     "baselines": {
       "catboost": {
-        "n": 2018,
-        "selected_n": 1025,
-        "accuracy": 74.1,
-        "brier": 0.21616,
-        "log_loss": 0.62324,
-        "avg_probability": 60.4
+        "n": 1960,
+        "selected_n": 1015,
+        "accuracy": 74.4,
+        "brier": 0.21503,
+        "log_loss": 0.62095,
+        "avg_probability": 60.7
       },
       "ensemble": {
-        "n": 2018,
-        "selected_n": 1057,
-        "accuracy": 73.7,
-        "brier": 0.21652,
-        "log_loss": 0.62405,
-        "avg_probability": 59.9
+        "n": 1960,
+        "selected_n": 1047,
+        "accuracy": 73.9,
+        "brier": 0.2153,
+        "log_loss": 0.62149,
+        "avg_probability": 60.2
       },
       "ensemble_player_formula": {
-        "n": 2018,
-        "selected_n": 1048,
-        "accuracy": 74.2,
-        "brier": 0.21581,
-        "log_loss": 0.6226,
-        "avg_probability": 59.2
+        "n": 1960,
+        "selected_n": 1041,
+        "accuracy": 74.4,
+        "brier": 0.21477,
+        "log_loss": 0.62047,
+        "avg_probability": 59.6
       },
       "player_formula": {
-        "n": 2018,
-        "selected_n": 942,
-        "accuracy": 74.4,
-        "brier": 0.22348,
-        "log_loss": 0.64724,
-        "avg_probability": 55.3
+        "n": 1960,
+        "selected_n": 934,
+        "accuracy": 74.6,
+        "brier": 0.22276,
+        "log_loss": 0.64558,
+        "avg_probability": 55.7
       }
     },
     "segments": {
       "surface": {
-        "HARD": {
-          "n": 1556,
-          "selected_n": 890,
-          "accuracy": 72.5,
-          "brier": 0.21708,
-          "log_loss": 0.62613,
-          "avg_probability": 61.7
-        },
         "CLAY": {
-          "n": 462,
-          "selected_n": 226,
-          "accuracy": 77.0,
-          "brier": 0.21291,
-          "log_loss": 0.6162,
-          "avg_probability": 57.6
+          "n": 439,
+          "selected_n": 212,
+          "accuracy": 78.8,
+          "brier": 0.20787,
+          "log_loss": 0.60489,
+          "avg_probability": 58.1
+        },
+        "HARD": {
+          "n": 1521,
+          "selected_n": 868,
+          "accuracy": 72.9,
+          "brier": 0.21682,
+          "log_loss": 0.6262,
+          "avg_probability": 61.7
         }
       },
       "market": {
         "set1_total": {
-          "n": 934,
-          "selected_n": 879,
-          "accuracy": 74.4,
-          "brier": 0.19355,
-          "log_loss": 0.57609,
+          "n": 932,
+          "selected_n": 876,
+          "accuracy": 74.2,
+          "brier": 0.19337,
+          "log_loss": 0.57641,
           "avg_probability": 72.9
         },
         "game_state": {
-          "n": 939,
-          "selected_n": 121,
-          "accuracy": 64.5,
-          "brier": 0.2428,
-          "log_loss": 0.6804,
-          "avg_probability": 47.3
+          "n": 888,
+          "selected_n": 100,
+          "accuracy": 66.0,
+          "brier": 0.24248,
+          "log_loss": 0.68022,
+          "avg_probability": 47.0
         },
         "match_winner": {
-          "n": 63,
-          "selected_n": 54,
-          "accuracy": 83.3,
-          "brier": 0.15923,
-          "log_loss": 0.50189,
-          "avg_probability": 71.6
-        },
-        "set1_winner": {
-          "n": 54,
-          "selected_n": 41,
-          "accuracy": 65.9,
-          "brier": 0.22268,
-          "log_loss": 0.63854,
-          "avg_probability": 68.5
+          "n": 60,
+          "selected_n": 52,
+          "accuracy": 82.7,
+          "brier": 0.15663,
+          "log_loss": 0.49122,
+          "avg_probability": 72.0
         },
         "set2_winner": {
-          "n": 27,
-          "selected_n": 20,
-          "accuracy": 70.0,
-          "brier": 0.19263,
-          "log_loss": 0.57284,
-          "avg_probability": 67.7
+          "n": 28,
+          "selected_n": 14,
+          "accuracy": 85.7,
+          "brier": 0.18414,
+          "log_loss": 0.55315,
+          "avg_probability": 66.3
+        },
+        "set1_winner": {
+          "n": 51,
+          "selected_n": 37,
+          "accuracy": 75.7,
+          "brier": 0.2123,
+          "log_loss": 0.61523,
+          "avg_probability": 68.9
         }
       }
     }
@@ -152,13 +152,13 @@
     "production_influence": false,
     "auto_promotion": false,
     "comparison_baseline": "ensemble_player_formula",
-    "brier_gain": -0.00031,
-    "log_loss_gain": -0.00126,
-    "accuracy_delta_pp": -0.8,
+    "brier_gain": -4e-05,
+    "log_loss_gain": -0.00095,
+    "accuracy_delta_pp": -0.3,
     "reason": "shadow_only_manual_gate"
   },
-  "current_scored_signals": 559,
-  "frozen_feature_snapshots_added": 0,
+  "current_scored_signals": 561,
+  "frozen_feature_snapshots_added": 112,
   "historical_feature_snapshots_added": 0,
   "historical_backfill_matches_skipped": 0,
   "note": "CatBoost + Player Intelligence działa wyłącznie w SHADOW. Nie zmienia Ensemble, Generatora, Adaptive PROD ani final_score. Wpływ produkcyjny wymaga osobnego gate po wiarygodnym holdoucie."
