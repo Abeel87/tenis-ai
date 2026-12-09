@@ -1,7 +1,7 @@
 {
   "version": "v8.6-shadow",
-  "generated_at": "2026-12-09T10:49:02.185637+00:00",
-  "status": "ACTIVE_PARTIAL",
+  "generated_at": "2026-12-09T11:32:04.973803+00:00",
+  "status": "ACTIVE",
   "production_mode": "shadow_only",
   "production_changed": false,
   "training": {
@@ -211,9 +211,252 @@
     }
   },
   "tabpfn_native_ab": {
-    "status": "pending_or_optional"
+    "status": "unavailable",
+    "reason": "tabpfn_not_installed_this_run",
+    "variants": {}
   },
-  "router_shadow": null,
+  "router_shadow": {
+    "global_cal_champion": "current",
+    "segment_levels": [
+      {
+        "fields": [
+          "market",
+          "tour",
+          "surface"
+        ],
+        "segments": {
+          "match_total|CHALLENGER|HARD": {
+            "model": "current",
+            "cal_n": 450,
+            "brier": 0.20723,
+            "log_loss": 0.6052
+          },
+          "match_winner|CHALLENGER|HARD": {
+            "model": "current",
+            "cal_n": 43,
+            "brier": 0.15541,
+            "log_loss": 0.49441
+          },
+          "set1_total|CHALLENGER|HARD": {
+            "model": "current",
+            "cal_n": 592,
+            "brier": 0.19295,
+            "log_loss": 0.5737
+          },
+          "set1_winner|CHALLENGER|HARD": {
+            "model": "direct_catboost",
+            "cal_n": 54,
+            "brier": 0.24146,
+            "log_loss": 0.67405
+          },
+          "game_state|CHALLENGER|HARD": {
+            "model": "current",
+            "cal_n": 564,
+            "brier": 0.23513,
+            "log_loss": 0.66294
+          },
+          "match_total|ITF|HARD": {
+            "model": "direct_catboost",
+            "cal_n": 53,
+            "brier": 0.25673,
+            "log_loss": 0.71199
+          },
+          "set1_total|ITF|HARD": {
+            "model": "current",
+            "cal_n": 99,
+            "brier": 0.16845,
+            "log_loss": 0.52004
+          },
+          "game_state|ITF|HARD": {
+            "model": "current",
+            "cal_n": 96,
+            "brier": 0.22749,
+            "log_loss": 0.64672
+          },
+          "match_total|ITF|CLAY": {
+            "model": "direct_catboost",
+            "cal_n": 29,
+            "brier": 0.29484,
+            "log_loss": 0.79048
+          },
+          "set1_total|ITF|CLAY": {
+            "model": "direct_catboost",
+            "cal_n": 60,
+            "brier": 0.12483,
+            "log_loss": 0.41447
+          },
+          "game_state|ITF|CLAY": {
+            "model": "current",
+            "cal_n": 57,
+            "brier": 0.21301,
+            "log_loss": 0.61627
+          },
+          "match_total|ATP|HARD": {
+            "model": "direct_catboost",
+            "cal_n": 53,
+            "brier": 0.20445,
+            "log_loss": 0.59336
+          },
+          "set1_total|ATP|HARD": {
+            "model": "current",
+            "cal_n": 54,
+            "brier": 0.24115,
+            "log_loss": 0.68398
+          },
+          "game_state|ATP|HARD": {
+            "model": "direct_catboost",
+            "cal_n": 39,
+            "brier": 0.26933,
+            "log_loss": 0.73658
+          },
+          "match_total|CHALLENGER|CLAY": {
+            "model": "current",
+            "cal_n": 83,
+            "brier": 0.204,
+            "log_loss": 0.5971
+          },
+          "set1_total|CHALLENGER|CLAY": {
+            "model": "current",
+            "cal_n": 148,
+            "brier": 0.16397,
+            "log_loss": 0.50769
+          },
+          "game_state|CHALLENGER|CLAY": {
+            "model": "current",
+            "cal_n": 141,
+            "brier": 0.23784,
+            "log_loss": 0.66924
+          }
+        }
+      },
+      {
+        "fields": [
+          "market",
+          "tour"
+        ],
+        "segments": {
+          "match_total|CHALLENGER": {
+            "model": "current",
+            "cal_n": 533,
+            "brier": 0.20673,
+            "log_loss": 0.60393
+          },
+          "match_winner|CHALLENGER": {
+            "model": "direct_catboost",
+            "cal_n": 56,
+            "brier": 0.15227,
+            "log_loss": 0.48842
+          },
+          "set1_total|CHALLENGER": {
+            "model": "current",
+            "cal_n": 740,
+            "brier": 0.18715,
+            "log_loss": 0.5605
+          },
+          "set1_winner|CHALLENGER": {
+            "model": "direct_catboost",
+            "cal_n": 69,
+            "brier": 0.21915,
+            "log_loss": 0.62819
+          },
+          "game_state|CHALLENGER": {
+            "model": "current",
+            "cal_n": 705,
+            "brier": 0.23567,
+            "log_loss": 0.6642
+          },
+          "match_total|ITF": {
+            "model": "direct_catboost",
+            "cal_n": 82,
+            "brier": 0.27021,
+            "log_loss": 0.73975
+          },
+          "set1_total|ITF": {
+            "model": "direct_catboost",
+            "cal_n": 159,
+            "brier": 0.15477,
+            "log_loss": 0.48734
+          },
+          "game_state|ITF": {
+            "model": "current",
+            "cal_n": 153,
+            "brier": 0.2221,
+            "log_loss": 0.63538
+          },
+          "match_total|ATP": {
+            "model": "direct_catboost",
+            "cal_n": 53,
+            "brier": 0.20445,
+            "log_loss": 0.59336
+          },
+          "set1_total|ATP": {
+            "model": "current",
+            "cal_n": 54,
+            "brier": 0.24115,
+            "log_loss": 0.68398
+          },
+          "game_state|ATP": {
+            "model": "direct_catboost",
+            "cal_n": 39,
+            "brier": 0.26933,
+            "log_loss": 0.73658
+          }
+        }
+      },
+      {
+        "fields": [
+          "market"
+        ],
+        "segments": {
+          "match_total": {
+            "model": "direct_catboost",
+            "cal_n": 679,
+            "brier": 0.21521,
+            "log_loss": 0.62174
+          },
+          "match_winner": {
+            "model": "current",
+            "cal_n": 66,
+            "brier": 0.14834,
+            "log_loss": 0.48062
+          },
+          "set1_total": {
+            "model": "current",
+            "cal_n": 978,
+            "brier": 0.18439,
+            "log_loss": 0.55457
+          },
+          "set1_winner": {
+            "model": "direct_catboost",
+            "cal_n": 85,
+            "brier": 0.21743,
+            "log_loss": 0.62488
+          },
+          "game_state": {
+            "model": "current",
+            "cal_n": 921,
+            "brier": 0.23518,
+            "log_loss": 0.66376
+          }
+        }
+      }
+    ],
+    "validation": {
+      "n": 2322,
+      "coverage": 1.0,
+      "brier": 0.20766,
+      "log_loss": 0.60489,
+      "selected_n": 1680,
+      "selected_coverage": 0.7235,
+      "accuracy": 73.0,
+      "threshold": 65.0
+    },
+    "validation_model_usage": {
+      "current": 2121,
+      "direct_catboost": 201
+    },
+    "policy": "calibration_only_champion_selection_hierarchical_fallback_validation_untouched"
+  },
   "latest_production_tabpfn_snapshot": {
     "n": 2322,
     "brier": 0.21703,
@@ -227,5 +470,13 @@
     "Market thresholds are selected on CAL and evaluated only on untouched VAL.",
     "Direct Tennis ML uses raw player profiles, surface Elo and opponent serve/return interaction features.",
     "Historical direct features use only matches strictly before the fixture calendar day to avoid same-day target leakage."
-  ]
+  ],
+  "models_available_for_router": [
+    "current",
+    "direct_catboost"
+  ],
+  "promotion_gate": {
+    "status": "shadow_only",
+    "rule": "no automatic production promotion; require repeated VAL/tracking win in Brier/log-loss and non-worse accuracy"
+  }
 }
